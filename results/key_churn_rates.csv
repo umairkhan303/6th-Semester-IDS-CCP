@@ -1,0 +1,13 @@
+,churn_rate,customers
+Month-to-month contract,0.427,3102.0
+One-year contract,0.111,1173.0
+Two-year contract,0.029,1359.0
+Tenure 0-6 months,0.522,1170.0
+Tenure 49-72 months,0.099,1789.0
+Fiber optic,0.421,2483.0
+DSL,0.187,1937.0
+No internet,0.072,1214.0
+Electronic check,0.457,1891.0
+Automatic payment (bank/card),0.155,2457.0
+No TechSupport (has internet),0.418,2771.0
+Has TechSupport,0.152,1649.0

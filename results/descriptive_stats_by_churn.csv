@@ -1,0 +1,5 @@
+,tenure,tenure,tenure,MonthlyCharges,MonthlyCharges,MonthlyCharges,TotalCharges,TotalCharges,TotalCharges
+,mean,median,std,mean,median,std,mean,median,std
+Churn,,,,,,,,,
+No,37.59,38.0,24.14,61.34,64.4,31.14,2564.72,1686.15,2343.19
+Yes,18.36,10.0,19.74,74.86,79.95,24.6,1564.59,740.3,1908.84

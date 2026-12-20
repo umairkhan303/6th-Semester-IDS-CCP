@@ -1,0 +1,4 @@
+,IQR-rule outliers,|z| > 3,min,max
+tenure,0,0,0.0,72.0
+MonthlyCharges,0,0,18.4,118.75
+TotalCharges,0,0,0.0,8684.8

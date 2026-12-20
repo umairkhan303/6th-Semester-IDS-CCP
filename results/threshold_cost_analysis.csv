@@ -1,0 +1,7 @@
+model,threshold,precision,recall,f1,FP,FN,expected_cost
+Logistic Regression,default 0.5,0.64,0.551,0.592,116,168,956
+Logistic Regression,cost-optimal (0.16),0.447,0.904,0.598,418,36,598
+Logistic Regression (balanced weights),default 0.5,0.51,0.778,0.616,280,83,695
+Logistic Regression (balanced weights),cost-optimal (0.33),0.442,0.912,0.595,431,33,596
+KNN (K=77),default 0.5,0.593,0.586,0.59,150,155,925
+KNN (K=77),cost-optimal (0.20),0.434,0.914,0.589,446,32,606

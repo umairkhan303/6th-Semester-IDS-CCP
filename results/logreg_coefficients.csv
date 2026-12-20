@@ -1,0 +1,25 @@
+,0
+cat__InternetService_No,-1.238
+cat__Contract_Two year,-0.8994
+num__tenure,-0.8011
+cat__OnlineSecurity_Yes,-0.3652
+cat__PhoneService_Yes,-0.3542
+cat__PaymentMethod_Credit card (automatic),-0.333
+cat__TechSupport_Yes,-0.3116
+cat__PaymentMethod_Bank transfer (automatic),-0.2993
+cat__InternetService_DSL,-0.2752
+cat__Contract_One year,-0.2668
+cat__Dependents_Yes,-0.2359
+cat__PaymentMethod_Mailed check,-0.189
+num__MonthlyCharges,-0.1676
+cat__OnlineBackup_Yes,-0.1022
+cat__Partner_Yes,0.0208
+cat__DeviceProtection_Yes,0.027
+cat__PaymentMethod_Electronic check,0.0876
+cat__SeniorCitizen_Yes,0.1441
+cat__StreamingMovies_Yes,0.3342
+cat__StreamingTV_Yes,0.3363
+cat__MultipleLines_Yes,0.3538
+cat__PaperlessBilling_Yes,0.3664
+cat__Contract_Month-to-month,0.4326
+cat__InternetService_Fiber optic,0.7795

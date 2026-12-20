@@ -1,0 +1,4 @@
+treatment,n_train,n_test,cv_roc_auc,accuracy,precision,recall,f1,roc_auc
+A_drop_rows,5626,1406,0.8454,0.8037,0.6531,0.5588,0.6023,0.8421
+B_zero_if_new,5634,1409,0.8461,0.8041,0.6541,0.5561,0.6012,0.8424
+C_median_impute,5634,1409,0.8461,0.8041,0.6541,0.5561,0.6012,0.8423

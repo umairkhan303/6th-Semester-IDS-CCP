@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,pr_auc,TP,FP,FN,TN
+Majority-class baseline,0.735,0.0,0.0,0.0,0.5,0.265,0,0,374,1035
+Logistic Regression,0.798,0.64,0.551,0.592,0.839,0.63,206,116,168,919
+Logistic Regression (balanced weights),0.742,0.51,0.778,0.616,0.839,0.63,291,280,83,755
+KNN (K=77),0.784,0.593,0.586,0.59,0.834,0.615,219,150,155,885

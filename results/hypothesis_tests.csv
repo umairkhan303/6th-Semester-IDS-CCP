@@ -1,0 +1,5 @@
+hypothesis,test,statistic,p_value,effect
+H1 Contract,chi-square,952.3080313215634,1.62e-207,Cramer's V = 0.411
+H0 gender (control),chi-square,0.018367028789542078,8.92e-01,Cramer's V = 0.002
+H3 Fiber vs DSL,chi-square,273.4428141087287,2.02e-61,Cramer's V = 0.249
+H2 Tenure (churn vs stay),Mann-Whitney U,1638556.0,1.07e-160,rank-biserial r = -0.470  (median 10 vs 38 months)

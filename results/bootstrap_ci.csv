@@ -1,0 +1,7 @@
+model,metric,mean,ci95_low,ci95_high
+Logistic Regression,auc,0.839,0.816,0.86
+Logistic Regression,recall,0.55,0.496,0.601
+Logistic Regression,precision,0.639,0.586,0.691
+KNN (K=77),auc,0.834,0.809,0.855
+KNN (K=77),recall,0.586,0.535,0.635
+KNN (K=77),precision,0.592,0.542,0.643
